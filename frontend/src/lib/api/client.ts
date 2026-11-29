@@ -36,7 +36,7 @@ export class ApiError extends Error {
   }
 }
 
-const configuredBase = process.env.NEXT_PUBLIC_API_BASE_URL?.trim();
+const configuredBase = process.env.API_URL?.trim();
 export const API_BASE_URL = (
   configuredBase && configuredBase.length > 0 ? configuredBase : "http://localhost:8000"
 ).replace(/\/+$/, "");
